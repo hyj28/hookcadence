@@ -1,0 +1,39 @@
+# macOS Finder metadata
+.DS_Store
+
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Go build output
+/bin/
+/api
+/apikey
+/scheduler
+/worker
+/callback
+/migrate
+
+# Terraform runtime (never commit cache, state, or plans)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+
+# Environment files (example is tracked; everything else is secret)
+.env
+.env.*
+!.env.example
+
+# Coverage
+coverage.out
+
+# Local overrides
+*.local
+*.override
